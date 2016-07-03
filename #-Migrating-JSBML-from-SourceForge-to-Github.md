@@ -1,5 +1,3 @@
-# Migrating JSBML from SourceForge to Github
-
 Since the Github Importer yielded horrendous results for the project we tried to import from SourceForge to Github, causing a difference  
 in commits for some branches as high as about 1200, and at that time I had only rudimentary knowledge of version control systems  
 and the whole rebasing (described in the private wiki here: https://github.com/sbmlteam/team/wiki/Moving-from-SVN-to-Git ) worked  
