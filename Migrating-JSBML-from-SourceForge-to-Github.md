@@ -132,7 +132,7 @@ This never happenened during the initial migration process and might be associat
 
 The main problem with migrating a project to Github is the inability to push to Github as a different user. 
 When you want something to be attributed to the right contributor - which is relevant for the tags and the issue tracker part of this guide - you have to make those people do the respective push, which might be impossible for really big projects.
-Also, Github really needs a native way for importing the whole issue tracker.
+Also, Github really needs a native way for the import of an issue tracker as whole.
 
 
 
