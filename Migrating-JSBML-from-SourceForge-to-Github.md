@@ -1,10 +1,7 @@
-Since the Github Importer yielded horrendous results for the project we tried to import from SourceForge to Github, causing a difference  
-in commits for some branches as high as about 1200, and at that time I had only rudimentary knowledge of version control systems  
-and the whole rebasing (described in the private wiki here: https://github.com/sbmlteam/team/wiki/Moving-from-SVN-to-Git ) worked  
-good only as long as it did not stumble upon an empty commit message, I did a quick search on the Internet and quickly decided to  
+Since the Github Importer yielded horrendous results for the project we tried to import from SourceForge to Github, causing a difference in commits for some branches as high as about 1200, and at that time I had only rudimentary knowledge of version control systems and the whole rebasing (described in the private wiki here: https://github.com/sbmlteam/team/wiki/Moving-from-SVN-to-Git ) worked good only as long as it did not stumble upon an empty commit message, I did a quick search on the Internet and quickly decided to  
 use git svn for the migration process instead.
   
-This guide will display in detail the steps I took for the conversion.  
+This guide will display in detail the steps I took for the conversion.
 I used a mix between the two methods found here: http://john.albin.net/git/convert-subversion-to-git and here:  
 http://www.sailmaker.co.uk/blog/2013/05/05/migrating-from-svn-to-git-preserving-branches-and-tags-3/.  
   
