@@ -39,6 +39,8 @@ For commits mapped to items no longer present in your project, the respective co
   
 Depending on the arguments you use for git svn clone, empty directories in your repository might be deleted.  
 
+Addendum: For big repositories with a large amount of branches, --no-metadata should be ommited, as failures during conversion might cause data loss in the finished repository
+
 ### 2. Compare your commits
 
 Now that you have your converted local repository, you might want to check your commits.  
